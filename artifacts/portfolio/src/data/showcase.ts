@@ -65,6 +65,7 @@ const categoriesByProjectId: Record<number, ProjectCategory[]> = {
   18: ["Business Websites"], // Game Zone ALi
   19: ["E-commerce Websites"], // NexGen E-Commerce Demo
   20: ["Business Websites"], // Royal Heights Real Estate
+  21: ["Business Websites"], // Sorella Premium Restaurant Website
 };
 
 export const featuredProjects: ShowcaseProject[] = [

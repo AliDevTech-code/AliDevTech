@@ -12,6 +12,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 21,
+    title: "Sorella — Premium Restaurant Website",
+    description: "Elegant Italian restaurant website with smooth animations, responsive design, food menu, interactive cart, WhatsApp ordering, table reservation form and image gallery.",
+    tags: ["React", "Responsive Design", "Restaurant Website", "WhatsApp"],
+    image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85",
+    liveLink: "https://premium-restaurant-website-tau.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a premium restaurant website like Sorella. Please share the details.")
+  },
+  {
     id: 20,
     title: "Royal Heights Real Estate",
     description: "Premium real-estate agency demo with responsive layouts, searchable property filters, listing cards and WhatsApp enquiries. Includes sample property listings and demo reviews.",
