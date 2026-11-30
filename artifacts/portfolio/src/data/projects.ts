@@ -32,6 +32,15 @@ export const projects: Project[] = [
   },
 
   {
+    id: 22,
+    title: "Lakki Market — Buy & Sell Marketplace",
+    description: "A modern OLX-style local marketplace where users can browse, search and post classified ads across mobiles, electronics, cars, property, animals, agriculture, jobs and more. Includes category filters, favourites, My Ads, seller contact and a responsive premium interface.",
+    tags: ["HTML5", "CSS3", "JavaScript", "LocalStorage", "Buy & Sell"],
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=85",
+    liveLink: "https://lakki-market-buy-sell.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a buy and sell marketplace website like Lakki Market. Please share the details.")
+  },
+  {
     id: 1,
     title: "Wish Me",
     description: "Beautiful birthday & anniversary wish website with animations, music player & elegant designs — built in PHP.",
