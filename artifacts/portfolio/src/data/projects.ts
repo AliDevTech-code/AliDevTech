@@ -12,6 +12,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 24,
+    title: "Elite Home Remodeling — Dallas, TX",
+    description: "Premium home improvement website concept for a Dallas remodeling company, featuring kitchen and bathroom remodeling, roofing, flooring, painting, project gallery filters, quote form, FAQs and responsive design.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Home Remodeling", "USA"],
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    liveLink: "https://elite-home-remodeling.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a professional home remodeling website like Elite Home Remodeling. Please share the details.")
+  },
+  {
     id: 21,
     title: "Sorella — Premium Restaurant Website",
     description: "Elegant Italian restaurant website with smooth animations, responsive design, food menu, interactive cart, WhatsApp ordering, table reservation form and image gallery.",
