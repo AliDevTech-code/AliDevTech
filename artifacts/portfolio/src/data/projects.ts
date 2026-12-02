@@ -41,6 +41,15 @@ export const projects: Project[] = [
     orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a buy and sell marketplace website like Lakki Market. Please share the details.")
   },
   {
+    id: 23,
+    title: "Market Explore — Premium Furniture Website",
+    description: "Luxury, mobile-responsive furniture showroom website for a Rawalpindi furniture business. Features product categories, searchable collections, product detail views, related products, Jahez packages, shop location and direct WhatsApp enquiries.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Furniture Website", "WhatsApp"],
+    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=85",
+    liveLink: "https://market-explore.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a premium furniture website like Market Explore. Please share the details.")
+  },
+  {
     id: 1,
     title: "Wish Me",
     description: "Beautiful birthday & anniversary wish website with animations, music player & elegant designs — built in PHP.",
