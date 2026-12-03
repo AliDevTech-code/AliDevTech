@@ -49,7 +49,7 @@ export function About() {
             <h3 className="text-2xl font-display font-semibold mb-6 text-white">I'm a passionate web developer building modern digital experiences.</h3>
             
             <p className="text-muted-foreground leading-relaxed mb-6 text-lg">
-              With over 3 years of experience in the web development industry, I specialize in creating stunning, user-friendly, and highly functional websites and applications. I work primarily with React, Node.js, and modern frontend technologies.
+              With over 5 years of experience in the web development industry, I specialize in creating stunning, user-friendly, and highly functional websites and applications. I work primarily with React, Node.js, and modern frontend technologies.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8 text-lg">
               Whether you need a simple landing page to showcase your business or a complex full-stack web application, I have the skills and dedication to help you succeed online. I don't just write code; I solve problems.
