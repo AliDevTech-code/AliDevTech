@@ -5,7 +5,7 @@ export function About() {
   const stats = [
     { icon: Briefcase, value: "50+", label: "Projects Completed" },
     { icon: Users, value: "30+", label: "Happy Clients" },
-    { icon: Code2, value: "3+", label: "Years Experience" },
+    { icon: Code2, value: "5+", label: "Years Experience" },
   ];
 
   return (
