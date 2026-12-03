@@ -112,7 +112,7 @@ export function Hero() {
                 <span className="text-xl">✨</span>
               </div>
               <div className="absolute bottom-12 -left-8 glass-card py-2 px-4 rounded-xl z-20 animate-bounce" style={{animationDuration: '4s', animationDelay: '1s'}}>
-                <span className="font-bold text-white text-sm">3+ Yrs Exp</span>
+                <span className="font-bold text-white text-sm">5+ Yrs Exp</span>
               </div>
             </div>
           </motion.div>
