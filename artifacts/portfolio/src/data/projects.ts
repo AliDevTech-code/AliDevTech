@@ -47,8 +47,7 @@ export const projects: Project[] = [
     image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85",
     liveLink: "https://elite-salon-demo.vercel.app/",
     orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a premium hair salon website like Elite Salon. Please share the details.")
-  }
-
+  },
   {
     id: 22,
     title: "Lakki Market — Buy & Sell Marketplace",
