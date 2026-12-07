@@ -45,7 +45,7 @@ export const projects: Project[] = [
     description: "A premium, mobile-first hair salon website featuring service and pricing pages, filtered gallery, team and about sections, customer reviews, FAQs, contact details and WhatsApp appointment requests.",
     tags: ["HTML5", "CSS3", "JavaScript", "Salon Website", "WhatsApp Booking"],
     image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85",
-    liveLink: "https://elite-salon-demo.vercel.app/",
+    liveLink: "https://elite-salon-demo-sand.vercel.app/",
     orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a premium hair salon website like Elite Salon. Please share the details.")
   },
   {
