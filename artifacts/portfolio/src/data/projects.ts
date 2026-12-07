@@ -49,6 +49,15 @@ export const projects: Project[] = [
     orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a premium hair salon website like Elite Salon. Please share the details.")
   },
   {
+    id: 26,
+    title: "Nawaz Food Products — Premium Masala Website",
+    description: "A premium, mobile-first food brand website showcasing Pakistani homemade masalay across Biryani, Karahi, Qorma, Tikka and Chaat categories. Includes product filters, weight and quantity selection, responsive product cards and direct WhatsApp ordering.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Food Brand", "WhatsApp Ordering"],
+    image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=85",
+    liveLink: "https://nawaz-food-products-fw540ofks-mralijaan690-langs-projects.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a professional food products website like Nawaz Food Products. Please share the details.")
+  },
+  {
     id: 22,
     title: "Lakki Market — Buy & Sell Marketplace",
     description: "A modern OLX-style local marketplace where users can browse, search and post classified ads across mobiles, electronics, cars, property, animals, agriculture, jobs and more. Includes category filters, favourites, My Ads, seller contact and a responsive premium interface.",
