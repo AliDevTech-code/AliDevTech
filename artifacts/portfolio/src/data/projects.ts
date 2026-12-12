@@ -8,9 +8,21 @@ export interface Project {
   liveLink: string;
   orderLink: string;
   price?: string;
+  sold?: boolean;
 }
 
 export const projects: Project[] = [
+  {
+    id: 27,
+    title: "Saad SMM Panel — Social Media Services Website",
+    description: "Responsive social media services website with searchable service listings, platform filters, direct WhatsApp enquiries and a mobile-friendly interface.",
+    tags: ["HTML5", "CSS3", "JavaScript", "SMM", "WhatsApp"],
+    image: "https://saad-smm-panel.vercel.app/assets/saad-smm-logo.webp",
+    liveLink: "https://saad-smm-panel.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a website like Saad SMM Panel. Please share the details."),
+    price: "Sold for $5 USD",
+    sold: true
+  },
   {
     id: 24,
     title: "Elite Home Remodeling — Dallas, TX",

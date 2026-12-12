@@ -25,6 +25,7 @@ export interface ShowcaseProject {
   liveLink: string;
   tech: string[];
   price?: string;
+  sold?: boolean;
   label?: string;
   ownProject?: boolean;
   orderLink?: string;
@@ -78,6 +79,7 @@ export const featuredProjects: ShowcaseProject[] = [
     liveLink: project.liveLink,
     tech: project.tags,
     price: project.price,
+    sold: project.sold,
     orderLink: project.orderLink,
   })),
   {
