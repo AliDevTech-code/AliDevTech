@@ -13,6 +13,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 29,
+    title: "Khan Electronics — Home Appliance Store",
+    description: "A responsive storefront for a Karachi appliance shop, with the owner’s photo, a searchable product catalog, category filters and direct WhatsApp ordering.",
+    tags: ["HTML5","CSS3","JavaScript","E-Commerce","WhatsApp Ordering"],
+    image: "https://khan-electronics-bice.vercel.app/assets/owner-preview.jpg",
+    liveLink: "https://khan-electronics-bice.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=Hi%20Ali%2C%20I%20am%20interested%20in%20an%20electronics%20website%20like%20Khan%20Electronics.%20Please%20share%20the%20details."
+  },
+  {
     id: 28,
     title: "New Star Furniture — Furniture Store Website",
     description: "Responsive furniture catalog for a Rawalpindi shop, with searchable chair, table and stool listings, category filters and WhatsApp price inquiries and orders.",
