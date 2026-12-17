@@ -13,6 +13,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 30,
+    title: "Digital Udhar — Smart Khata Web App",
+    description: "Mobile-friendly digital ledger for shopkeepers with private accounts, customer-wise udhar and wasooli, editable transactions, automatic balances, PDF receipts and WhatsApp sharing.",
+    tags: ["Next.js", "Tailwind CSS", "PostgreSQL", "Web App", "WhatsApp"],
+    image: "/images/digital-udhar-preview.webp",
+    liveLink: "https://digital-udhar-taupe.vercel.app/",
+    orderLink: "https://wa.me/923063159899?text=" + encodeURIComponent("Hi Ali, I am interested in a digital khata web app like Digital Udhar. Please share the details.")
+  },
+  {
     id: 29,
     title: "Khan Electronics — Home Appliance Store",
     description: "A responsive storefront for a Karachi appliance shop, with the owner’s photo, a searchable product catalog, category filters and direct WhatsApp ordering.",
